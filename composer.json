@@ -1,0 +1,21 @@
+{
+    "name": "dariodelogu/monti-module-files",
+    "type": "library",
+    "description": "A module for manage monti files",
+    "license": "Apache-2.0",
+    "require": {
+        "ext-fileinfo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "\\App\\Modules\\Files\\": "src/"
+        }
+    },
+    "extra": {
+        "monti-framework": {
+            "providers": [
+                "App\\Modules\\Files\\Bootstrap"
+            ]
+        }
+    }
+}

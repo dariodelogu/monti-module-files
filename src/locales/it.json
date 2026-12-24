@@ -1,0 +1,13 @@
+{
+    "The file can't be saved": "Impossibile salvare il file",
+    "Upload failed, the file may be too big for the server": "Caricamento non riuscito: il file potrebbe essere troppo grande per il server",
+    "The file is too big": "Il file è troppo grande",
+    "File type not allowed": "Tipo di file non consentito",
+    "Add files": "Aggiungi file",
+    "Drag to reorder": "Trascina per riordinare",
+    "Maximum :size per file": "Massimo :size per file",
+    "Remove": "Rimuovi",
+    "Uploading": "Caricamento in corso",
+    "Upload failed": "Caricamento non riuscito",
+    "Wait for the uploads to finish": "Attendi la fine dei caricamenti"
+}
